@@ -8,7 +8,7 @@ The VM is designed to provide a stable and privacy-focused environment for Open-
 ## 📥 Download
 
 ➡️ Download the latest OVA release here:  
-https://archive.org/details/oculus_202508
+https://sourceforge.net/projects/oculus-osint/files/
 
 *(Host the `.ova` file externally, e.g., Mega.nz, Google Drive, or Archive.org, since GitHub does not support large file hosting.)*
 
